@@ -96,7 +96,4 @@ It prompts for a paragraph and prints the model output.
 
 ---
 
-## License
-
-Add a license file or update this section as needed.
 
